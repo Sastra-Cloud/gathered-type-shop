@@ -1,0 +1,32 @@
+{
+  "id": "/pos/index.html",
+  "description": "Shop sales, barcode scanning and receipts, with offline cash checkout after preparation.",
+  "lang": "en",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "start_url": "/pos/index.html",
+  "scope": "/pos/",
+  "display": "standalone",
+  "background_color": "#f4f5f4",
+  "theme_color": "#202622",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/pos-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

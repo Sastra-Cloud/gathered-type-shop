@@ -1,0 +1,22 @@
+{
+  "name": { "en": "Gathered Type Shop", "km": "Gathered Type Shop" },
+  "shortName": "Gathered Type",
+  "orderReferencePrefix": "GT",
+  "logo": "/brand/shop-logo.png",
+  "inverseLogo": "/brand/shop-logo-reversed.png",
+  "icon": "/brand/site-icon.png",
+  "favicon": "/brand/favicon-32.png",
+  "appleIcon": "/brand/apple-touch-icon.png",
+  "social": { "en": "/brand/social-en.png", "km": "/brand/social-km.png" },
+  "pos": {
+    "name": "Gathered Type Shop POS",
+    "shortName": "Gathered Type POS",
+    "icon192": "/brand/icon-192.png",
+    "icon512": "/brand/icon-512.png"
+  },
+  "footer": {
+    "owner": { "en": "Gathered Type Shop", "km": "Gathered Type Shop" },
+    "ownerLogo": "",
+    "affiliation": { "en": "", "km": "" }
+  }
+}
